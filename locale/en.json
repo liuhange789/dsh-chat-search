@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Chat Search",
+    "description": "Full-text search across all saved DSH sessions: keywords or phrases, relevance ranking, snippets and date filters, with a local index."
+  }
+}

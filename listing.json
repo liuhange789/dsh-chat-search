@@ -1,0 +1,19 @@
+{
+  "name": "@liuhange/dsh-chat-search",
+  "displayName": { "en": "Chat Search", "zh": "跨会话搜索" },
+  "tagline": {
+    "en": "Full-text search across every saved DSH session, with snippets and date filters.",
+    "zh": "跨全部历史会话全文搜索：关键词、片段、日期筛选，一搜即中"
+  },
+  "description": {
+    "en": "Full-text search across all saved DSH chat sessions under $DSH_HOME/sessions (all workspaces): keyword AND search with quoted phrases, relevance ranking (term frequency + title match + recency), highlighted snippets, since/until date filters (YYYY-MM-DD or ISO), and a local index in <workspace>/.dsh/chat-search/index.json. No config, no API key.",
+    "zh": "跨 $DSH_HOME/sessions 下全部历史会话（所有工作区）的全文搜索：关键词 AND 检索与引号短语、相关性排序（词频 + 标题命中 + 新近度）、命中片段高亮、since/until 日期筛选（YYYY-MM-DD 或 ISO），本地索引存于 <工作区>/.dsh/chat-search/index.json。零配置、零密钥。"
+  },
+  "tags": ["dsh", "search", "chat", "history", "full-text", "session"],
+  "tools": ["chat_search", "chat_search_reindex", "chat_search_stats"],
+  "commands": ["find"],
+  "install": "dsh plugin --profile web add @liuhange/dsh-chat-search",
+  "compat": { "dsh": ">=0.2.2-rc.5 <0.3.0", "node": ">=20", "l5": true },
+  "license": "MIT",
+  "price": 0
+}

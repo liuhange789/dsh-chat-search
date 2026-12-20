@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "builtAt": 1797766121922,
+  "sessions": [
+    {
+      "id": "session-aaa",
+      "workspace": "proj",
+      "file": "C:\\Users\\HP\\AppData\\Local\\Temp\\dshhome-jn4sTz\\sessions\\--proj--\\session-aaa\\session.jsonl",
+      "mtime": 1797766121900.1,
+      "title": "帮我找一下之前聊过的 docker 部署方案",
+      "messages": [
+        {
+          "role": "user",
+          "text": "帮我找一下之前聊过的 docker 部署方案",
+          "ts": 1797766119898
+        },
+        {
+          "role": "assistant",
+          "text": "之前我们讨论过 docker compose 部署，用 8080 端口。",
+          "ts": 1797766120898
+        }
+      ]
+    }
+  ]
+}
